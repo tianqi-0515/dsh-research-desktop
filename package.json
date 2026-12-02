@@ -1,0 +1,59 @@
+{
+  "name": "dsh-research-desktop",
+  "version": "1.0.0",
+  "description": "Desk research for DeepSeek Harness: read web pages, drive Windows app UI, turn videos into text, and file findings into categorized digests. · 资料侦察台：抓网页、读软件界面、视频转文字，按分类汇总成文档。",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "tianqi-0515",
+    "url": "https://github.com/tianqi-0515"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tianqi-0515/dsh-research-desktop.git"
+  },
+  "homepage": "https://github.com/tianqi-0515/dsh-research-desktop#readme",
+  "bugs": {
+    "url": "https://github.com/tianqi-0515/dsh-research-desktop/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "research",
+    "web-fetch",
+    "automation",
+    "windows",
+    "uiautomation",
+    "cdp",
+    "transcription"
+  ],
+  "os": [
+    "win32"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "scripts",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

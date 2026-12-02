@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "资料侦察台",
+    "description": "抓取网页正文、读取并操控本机软件界面来取资料，并把查到的东西按分类汇总成 Markdown 摘要文档。",
+    "detail": "docs/DETAIL.md"
+  }
+}

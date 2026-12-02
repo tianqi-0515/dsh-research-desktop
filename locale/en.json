@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Research desk",
+    "description": "Fetches web page text, reads and drives desktop app interfaces, and files findings into categorized Markdown digests.",
+    "detail": "docs/DETAIL.md"
+  }
+}
